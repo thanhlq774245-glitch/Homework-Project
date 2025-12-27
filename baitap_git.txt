@@ -1,0 +1,7 @@
+BÀI THỰC HÀNH SỐ 2
+
+Họ tên: Lê Quang Thành
+Lớp: TTNT và ứng dụng
+Nội dung:
+- Tạo repository trên GitHub
+- Thêm file và push dữ liệu
